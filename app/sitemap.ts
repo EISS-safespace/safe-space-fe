@@ -5,6 +5,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     {
       url: "http://localhost:3000",
       lastModified: new Date(),
-    }
+    },
   ];
 }
