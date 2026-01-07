@@ -4,6 +4,20 @@ const nextConfig = {
   swcMinify: true,
   images: {
     domains: ["localhost"],
+    remotePatterns: [
+      {
+        protocol: 'http',
+        hostname: 'localhost',
+        port: '3000',
+        pathname: '/uploads/**',
+      },
+      {
+        protocol: 'http',
+        hostname: 'localhost',
+        port: '3010',
+        pathname: '/uploads/**',
+      },
+    ],
   },
 };
 
