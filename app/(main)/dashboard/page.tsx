@@ -122,7 +122,7 @@ export default function DashboardPage() {
                   src={
                     user.avatarUrl.startsWith("http")
                       ? user.avatarUrl
-                      : `http://localhost:3001${user.avatarUrl}`
+                      : user.avatarUrl
                   }
                   alt={user.displayName}
                   className="h-full w-full object-cover"

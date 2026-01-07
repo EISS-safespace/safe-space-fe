@@ -127,7 +127,7 @@ export function PostCard({ post, onLike, onComment, onShare, onDelete }: PostCar
                 src={
                   post.user.avatarUrl.startsWith("http")
                     ? post.user.avatarUrl
-                    : `http://localhost:3001${post.user.avatarUrl}`
+                    : post.user.avatarUrl
                 }
                 alt={post.user.displayName}
                 className="h-full w-full object-cover"
@@ -243,7 +243,7 @@ export function PostCard({ post, onLike, onComment, onShare, onDelete }: PostCar
                 .map((media: any) => (
                   <img
                     key={media.id}
-                    src={`http://localhost:3001${media.originalUrl}`}
+                    src={media.originalUrl}
                     alt={media.altText || "Post image"}
                     className="h-48 w-full rounded-lg object-cover"
                   />
@@ -262,7 +262,7 @@ export function PostCard({ post, onLike, onComment, onShare, onDelete }: PostCar
                     key={media.id}
                     controls
                     className="w-full"
-                    src={`http://localhost:3001${media.originalUrl}`}
+                    src={media.originalUrl}
                   >
                     Your browser does not support the audio element.
                   </audio>

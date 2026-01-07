@@ -50,7 +50,12 @@ export function StoryDetailModal({ storyId, isOpen, onClose, getCategoryColor }:
     try {
       setIsLoading(true);
       const response = await hopeWallAPI.getStoryById(storyId);
-      setStory(response.data.story);
+      // Backend returns story data directly, map 'user' to 'author' for frontend
+      const storyData = response.data;
+      if (storyData.user) {
+        storyData.author = storyData.user;
+      }
+      setStory(storyData);
     } catch (error) {
       toast.error("Failed to load story");
       console.error(error);

@@ -160,7 +160,7 @@ export default function ProfilePage() {
             src={
               profileUser.coverPhotoUrl.startsWith("http")
                 ? profileUser.coverPhotoUrl
-                : `http://localhost:3001${profileUser.coverPhotoUrl}`
+                : profileUser.coverPhotoUrl
             }
             alt="Cover"
             className="h-full w-full object-cover"
@@ -193,7 +193,7 @@ export default function ProfilePage() {
                   src={
                     profileUser.avatarUrl.startsWith("http")
                       ? profileUser.avatarUrl
-                      : `http://localhost:3001${profileUser.avatarUrl}`
+                      : profileUser.avatarUrl
                   }
                   alt={profileUser.displayName}
                   className="h-full w-full object-cover"
